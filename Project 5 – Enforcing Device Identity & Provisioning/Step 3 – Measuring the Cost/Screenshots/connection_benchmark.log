@@ -1,0 +1,68 @@
+C:\Users\chike\Documents\EXTERN Files\Project 5 – Enforcing Device Identity & Provisioning\Step 3 – Measuring the Cost\Lab Code\mtls_benchmark.py:69: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  client = mqtt.Client(
+C:\Users\chike\Documents\EXTERN Files\Project 5 – Enforcing Device Identity & Provisioning\Step 3 – Measuring the Cost\Lab Code\mtls_benchmark.py:112: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  client = mqtt.Client(
+============================================================
+mTLS Benchmark: Connection Time
+============================================================
+Running 20 connection trials for each mode...
+
+Testing One-Way TLS (port 8883)...
+  Trial 1: 86.7 ms
+  Trial 2: 28.1 ms
+  Trial 3: 31.7 ms
+  Trial 4: 31.0 ms
+  Trial 5: 36.6 ms
+  Trial 6: 28.6 ms
+  Trial 7: 6.9 ms
+  Trial 8: 10.7 ms
+  Trial 9: 12.0 ms
+  Trial 10: 8.0 ms
+  Trial 11: 10.9 ms
+  Trial 12: 31.4 ms
+  Trial 13: 28.4 ms
+  Trial 14: 9.6 ms
+  Trial 15: 31.4 ms
+  Trial 16: 7.0 ms
+  Trial 17: 21.6 ms
+  Trial 18: 28.4 ms
+  Trial 19: 11.2 ms
+  Trial 20: 11.7 ms
+
+Testing Mutual TLS (port 8884)...
+  Trial 1: 35.5 ms
+  Trial 2: 7.4 ms
+  Trial 3: 9.2 ms
+  Trial 4: 24.9 ms
+  Trial 5: 9.7 ms
+  Trial 6: 7.8 ms
+  Trial 7: 11.1 ms
+  Trial 8: 11.0 ms
+  Trial 9: 35.4 ms
+  Trial 10: 12.7 ms
+  Trial 11: 12.7 ms
+  Trial 12: 33.5 ms
+  Trial 13: 29.3 ms
+  Trial 14: 10.5 ms
+  Trial 15: 12.7 ms
+  Trial 16: 11.0 ms
+  Trial 17: 19.6 ms
+  Trial 18: 9.5 ms
+  Trial 19: 11.6 ms
+  Trial 20: 30.6 ms
+
+============================================================
+  Connection Time Comparison
+============================================================
+  Trials: 20
+
+  One-Way TLS:
+    Average: 23.6 ms
+    Min: 6.9 ms | Max: 86.7 ms
+
+  Mutual TLS:
+    Average: 17.3 ms
+    Min: 7.4 ms | Max: 35.5 ms
+
+  Overhead: +-6.3 ms (+-26.8%)
+============================================================

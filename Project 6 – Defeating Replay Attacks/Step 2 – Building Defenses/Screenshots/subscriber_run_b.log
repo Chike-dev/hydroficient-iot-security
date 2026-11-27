@@ -1,0 +1,48 @@
+============================================================
+Grand Marina Security Dashboard (Defended)
+============================================================
+Subscribing to: hydroficient/grandmarina/#
+Certificate: certs/device-001.pem
+Max message age: 30 seconds
+============================================================
+C:\Users\chike\Documents\EXTERN Files\Project 6 – Defeating Replay Attacks\Step 2 – Building Defenses\Lab Code\subscriber_defended.py:265: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  client = mqtt.Client(client_id=CLIENT_NAME, **MQTT_CLIENT_ARGS)
+
+[CONNECTING] localhost:8883...
+
+[LISTENING] Waiting for messages (Ctrl+C to stop)...
+
+[SUCCESS] Connected to broker as GrandMarina-Dashboard-Defended
+[INFO] Replay defenses ACTIVE
+[INFO] HMAC verification: ON
+[INFO] Timestamp window: 30 seconds
+[INFO] Sequence tracking: ON
+[INFO] Subscribing to: hydroficient/grandmarina/#
+[SUBSCRIBED] QoS granted: (1,)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 48.46 LPM | Seq: 1
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+  Stats: 1 accepted, 0 rejected (1 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 54.64 LPM | Seq: 2
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+  Stats: 2 accepted, 0 rejected (2 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 45.17 LPM | Seq: 3
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+  Stats: 3 accepted, 0 rejected (3 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 48.46 LPM | Seq: 1
+  Failed check: SEQUENCE
+  Reason: Sequence 1 <= last seen 3 (replay detected)
+  Stats: 3 accepted, 1 rejected (4 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 54.64 LPM | Seq: 2
+  Failed check: SEQUENCE
+  Reason: Sequence 2 <= last seen 3 (replay detected)
+  Stats: 3 accepted, 2 rejected (5 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 45.17 LPM | Seq: 3
+  Failed check: SEQUENCE
+  Reason: Sequence 3 <= last seen 3 (replay detected)
+  Stats: 3 accepted, 3 rejected (6 total)

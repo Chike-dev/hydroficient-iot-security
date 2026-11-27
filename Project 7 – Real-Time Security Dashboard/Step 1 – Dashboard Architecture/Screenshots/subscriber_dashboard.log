@@ -1,0 +1,213 @@
+============================================================
+Grand Marina Security Dashboard (Live)
+============================================================
+Subscribing to: hydroficient/grandmarina/#
+Certificate: certs/device-001.pem
+Max message age: 30 seconds
+Dashboard: http://localhost:8000
+============================================================
+2026-11-08 07:43:54,150 - DASHBOARD - Starting Dashboard Server...
+2026-11-08 07:43:54,188 - DASHBOARD - HTTP server running on http://localhost:8000
+2026-11-08 07:43:55,029 - DASHBOARD - server listening on [::1]:8765
+2026-11-08 07:43:55,029 - DASHBOARD - server listening on 127.0.0.1:8765
+2026-11-08 07:43:55,029 - DASHBOARD - WebSocket server running on ws://localhost:8765
+2026-11-08 07:43:55,182 - DASHBOARD - connection open
+2026-11-08 07:43:55,182 - DASHBOARD - Dashboard client connected. Total clients: 1
+C:\Users\chike\Documents\EXTERN Files\Project 7 – Real-Time Security Dashboard\Step 1 – Dashboard Architecture\Lab Code\subscriber_dashboard.py:315: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  client = mqtt.Client(client_id=CLIENT_NAME, **MQTT_CLIENT_ARGS)
+2026-11-08 07:43:56,203 - DASHBOARD - connection open
+2026-11-08 07:43:56,204 - DASHBOARD - Dashboard client connected. Total clients: 2
+
+[CONNECTING] localhost:8883...
+[LISTENING] Waiting for messages (Ctrl+C to stop)...
+
+[SUCCESS] Connected to broker as GrandMarina-Dashboard-Live
+[INFO] Replay defenses ACTIVE
+[INFO] HMAC verification: ON
+[INFO] Timestamp window: 30 seconds
+[INFO] Sequence tracking: ON
+[INFO] Live dashboard: ON
+[INFO] Subscribing to: hydroficient/grandmarina/#
+[SUBSCRIBED] QoS granted: (1,)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 52.3 LPM | Seq: 1
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:43:58,360 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.56 PSI
+  Stats: 1 accepted, 0 rejected (1 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 46.01 LPM | Seq: 2
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:44:03,364 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 2 accepted, 0 rejected (2 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 50.53 LPM | Seq: 3
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:44:08,364 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 3 accepted, 0 rejected (3 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 47.41 LPM | Seq: 4
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:44:13,367 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 4 accepted, 0 rejected (4 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 49.62 LPM | Seq: 5
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:44:18,367 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.53 PSI
+  Stats: 5 accepted, 0 rejected (5 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 46.13 LPM | Seq: 6
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:44:23,371 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.23 PSI
+  Stats: 6 accepted, 0 rejected (6 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 52.51 LPM | Seq: 7
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:44:28,372 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.93 PSI
+  Stats: 7 accepted, 0 rejected (7 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 54.41 LPM | Seq: 8
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:44:33,375 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.94 PSI
+  Stats: 8 accepted, 0 rejected (8 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 51.94 LPM | Seq: 9
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:44:38,380 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 9 accepted, 0 rejected (9 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 54.06 LPM | Seq: 10
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:44:43,390 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.99 PSI
+  Stats: 10 accepted, 0 rejected (10 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 45.97 LPM | Seq: 11
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:44:48,391 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.06 PSI
+  Stats: 11 accepted, 0 rejected (11 total)
+2026-11-08 07:44:50,768 - DASHBOARD - Dashboard client disconnected. Total clients: 1
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 52.0 LPM | Seq: 12
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:44:53,395 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.12 PSI
+  Stats: 12 accepted, 0 rejected (12 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 45.84 LPM | Seq: 13
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:44:58,396 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 60.69 PSI
+  Stats: 13 accepted, 0 rejected (13 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 52.56 LPM | Seq: 14
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:45:03,399 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 14 accepted, 0 rejected (14 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 51.08 LPM | Seq: 15
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:45:08,400 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 15 accepted, 0 rejected (15 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 45.75 LPM | Seq: 16
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:45:13,403 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.12 PSI
+  Stats: 16 accepted, 0 rejected (16 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 45.33 LPM | Seq: 17
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:45:18,406 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 17 accepted, 0 rejected (17 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 49.28 LPM | Seq: 18
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:45:23,407 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 18 accepted, 0 rejected (18 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 47.46 LPM | Seq: 19
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:45:28,409 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 60.4 PSI
+  Stats: 19 accepted, 0 rejected (19 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 47.86 LPM | Seq: 20
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:45:33,411 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 60.98 PSI
+  Stats: 20 accepted, 0 rejected (20 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 51.69 LPM | Seq: 21
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:45:38,414 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.69 PSI
+  Stats: 21 accepted, 0 rejected (21 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 49.94 LPM | Seq: 22
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:45:43,417 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 22 accepted, 0 rejected (22 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 49.54 LPM | Seq: 23
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:45:48,420 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.15 PSI
+  Stats: 23 accepted, 0 rejected (23 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 48.15 LPM | Seq: 24
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:45:53,424 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.83 PSI
+  Stats: 24 accepted, 0 rejected (24 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 47.28 LPM | Seq: 25
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:45:58,426 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 25 accepted, 0 rejected (25 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 51.52 LPM | Seq: 26
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:46:03,429 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.69 PSI
+  Stats: 26 accepted, 0 rejected (26 total)
+2026-11-08 07:46:04,024 - DASHBOARD - connection open
+2026-11-08 07:46:04,025 - DASHBOARD - Dashboard client connected. Total clients: 2
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 47.17 LPM | Seq: 27
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:46:08,432 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.88 PSI
+  Stats: 27 accepted, 0 rejected (27 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 53.59 LPM | Seq: 28
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:46:13,433 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 60.13 PSI
+  Stats: 28 accepted, 0 rejected (28 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 50.26 LPM | Seq: 29
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:46:18,433 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 29 accepted, 0 rejected (29 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 54.05 LPM | Seq: 30
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:46:23,437 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 30 accepted, 0 rejected (30 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 45.26 LPM | Seq: 31
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:46:28,438 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  [ALERT] High pressure detected: 61.08 PSI
+  Stats: 31 accepted, 0 rejected (31 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 46.44 LPM | Seq: 32
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:46:33,441 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 32 accepted, 0 rejected (32 total)

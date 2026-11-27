@@ -1,0 +1,113 @@
+
+============================================================
+EXPERIMENT: Defense=counter vs Attack=immediate
+============================================================
+
+[STEP 1] Generating 5 legitimate messages...
+  Message 1: seq=1, flow=48.19 LPM
+  Message 2: seq=2, flow=52.7 LPM
+  Message 3: seq=3, flow=50.7 LPM
+  Message 4: seq=4, flow=50.96 LPM
+  Message 5: seq=5, flow=47.7 LPM
+
+[STEP 2] Processing legitimate messages through subscriber...
+  [ACCEPTED] seq=1 - All checks passed
+  [ACCEPTED] seq=2 - All checks passed
+  [ACCEPTED] seq=3 - All checks passed
+  [ACCEPTED] seq=4 - All checks passed
+  [ACCEPTED] seq=5 - All checks passed
+
+[STEP 3] Creating immediate replay attack...
+  Replaying 5 messages (2s delay)
+
+[STEP 4] Running attack...
+  [REJECTED] seq=1 - Sequence 1 <= last seen 5
+  [REJECTED] seq=2 - Sequence 2 <= last seen 5
+  [REJECTED] seq=3 - Sequence 3 <= last seen 5
+  [REJECTED] seq=4 - Sequence 4 <= last seen 5
+  [REJECTED] seq=5 - Sequence 5 <= last seen 5
+
+[RESULTS]
+  Messages tested: 5
+  Accepted: 0
+  Rejected: 5
+  Rejection rate: 100%
+
+============================================================
+EXPERIMENT: Defense=counter vs Attack=delayed
+============================================================
+
+[STEP 1] Generating 5 legitimate messages...
+  Message 1: seq=1, flow=48.82 LPM
+  Message 2: seq=2, flow=46.8 LPM
+  Message 3: seq=3, flow=49.89 LPM
+  Message 4: seq=4, flow=47.01 LPM
+  Message 5: seq=5, flow=47.94 LPM
+
+[STEP 2] Processing legitimate messages through subscriber...
+  [ACCEPTED] seq=1 - All checks passed
+  [ACCEPTED] seq=2 - All checks passed
+  [ACCEPTED] seq=3 - All checks passed
+  [ACCEPTED] seq=4 - All checks passed
+  [ACCEPTED] seq=5 - All checks passed
+
+[STEP 3] Creating delayed replay attack...
+  Replaying 5 messages (simulating 60s delay)
+
+[STEP 4] Running attack...
+  [REJECTED] seq=1 - Sequence 1 <= last seen 5
+  [REJECTED] seq=2 - Sequence 2 <= last seen 5
+  [REJECTED] seq=3 - Sequence 3 <= last seen 5
+  [REJECTED] seq=4 - Sequence 4 <= last seen 5
+  [REJECTED] seq=5 - Sequence 5 <= last seen 5
+
+[RESULTS]
+  Messages tested: 5
+  Accepted: 0
+  Rejected: 5
+  Rejection rate: 100%
+
+============================================================
+EXPERIMENT: Defense=counter vs Attack=modified
+============================================================
+
+[STEP 1] Generating 5 legitimate messages...
+  Message 1: seq=1, flow=47.29 LPM
+  Message 2: seq=2, flow=47.86 LPM
+  Message 3: seq=3, flow=45.37 LPM
+  Message 4: seq=4, flow=49.56 LPM
+  Message 5: seq=5, flow=45.97 LPM
+
+[STEP 2] Processing legitimate messages through subscriber...
+  [ACCEPTED] seq=1 - All checks passed
+  [ACCEPTED] seq=2 - All checks passed
+  [ACCEPTED] seq=3 - All checks passed
+  [ACCEPTED] seq=4 - All checks passed
+  [ACCEPTED] seq=5 - All checks passed
+
+[STEP 3] Creating modified replay attack...
+  Replaying 5 MODIFIED messages
+
+[STEP 4] Running attack...
+  [ACCEPTED] seq=6 - All checks passed
+  [ACCEPTED] seq=7 - All checks passed
+  [ACCEPTED] seq=8 - All checks passed
+  [ACCEPTED] seq=9 - All checks passed
+  [ACCEPTED] seq=10 - All checks passed
+
+[RESULTS]
+  Messages tested: 5
+  Accepted: 5
+  Rejected: 0
+  Rejection rate: 0%
+
+============================================================
+EXPERIMENT SUMMARY
+============================================================
+Defense      Attack       Accepted   Rejected   Rate    
+----------------------------------------------------
+counter      immediate    0          5          100%
+counter      delayed      0          5          100%
+counter      modified     5          0          0%
+
+[SAVED] Results saved to experiment_results.json

@@ -1,0 +1,87 @@
+[
+  {
+    "topic": "hydroficient/grandmarina/device-001/sensors",
+    "payload": {
+      "device_id": "HYDROLOGIC-Device-001",
+      "timestamp": "2026-11-08T02:21:21.332176Z",
+      "readings": {
+        "pressure_upstream": 59.27,
+        "pressure_downstream": 57.72,
+        "flow_rate": 51.57,
+        "gate_a_position": 46.8,
+        "gate_b_position": 46.5
+      },
+      "status": "operational"
+    },
+    "captured_at": "2026-11-08T02:21:21.336673Z",
+    "original_payload_bytes": "{\n  \"device_id\": \"HYDROLOGIC-Device-001\",\n  \"timestamp\": \"2026-11-08T02:21:21.332176Z\",\n  \"readings\": {\n    \"pressure_upstream\": 59.27,\n    \"pressure_downstream\": 57.72,\n    \"flow_rate\": 51.57,\n    \"gate_a_position\": 46.8,\n    \"gate_b_position\": 46.5\n  },\n  \"status\": \"operational\"\n}"
+  },
+  {
+    "topic": "hydroficient/grandmarina/device-001/sensors",
+    "payload": {
+      "device_id": "HYDROLOGIC-Device-001",
+      "timestamp": "2026-11-08T02:21:26.333914Z",
+      "readings": {
+        "pressure_upstream": 59.42,
+        "pressure_downstream": 56.24,
+        "flow_rate": 50.81,
+        "gate_a_position": 44.1,
+        "gate_b_position": 46.9
+      },
+      "status": "operational"
+    },
+    "captured_at": "2026-11-08T02:21:26.336809Z",
+    "original_payload_bytes": "{\n  \"device_id\": \"HYDROLOGIC-Device-001\",\n  \"timestamp\": \"2026-11-08T02:21:26.333914Z\",\n  \"readings\": {\n    \"pressure_upstream\": 59.42,\n    \"pressure_downstream\": 56.24,\n    \"flow_rate\": 50.81,\n    \"gate_a_position\": 44.1,\n    \"gate_b_position\": 46.9\n  },\n  \"status\": \"operational\"\n}"
+  },
+  {
+    "topic": "hydroficient/grandmarina/device-001/sensors",
+    "payload": {
+      "device_id": "HYDROLOGIC-Device-001",
+      "timestamp": "2026-11-08T02:21:31.336490Z",
+      "readings": {
+        "pressure_upstream": 58.73,
+        "pressure_downstream": 55.29,
+        "flow_rate": 53.14,
+        "gate_a_position": 43.6,
+        "gate_b_position": 44.9
+      },
+      "status": "operational"
+    },
+    "captured_at": "2026-11-08T02:21:31.337891Z",
+    "original_payload_bytes": "{\n  \"device_id\": \"HYDROLOGIC-Device-001\",\n  \"timestamp\": \"2026-11-08T02:21:31.336490Z\",\n  \"readings\": {\n    \"pressure_upstream\": 58.73,\n    \"pressure_downstream\": 55.29,\n    \"flow_rate\": 53.14,\n    \"gate_a_position\": 43.6,\n    \"gate_b_position\": 44.9\n  },\n  \"status\": \"operational\"\n}"
+  },
+  {
+    "topic": "hydroficient/grandmarina/device-001/sensors",
+    "payload": {
+      "device_id": "HYDROLOGIC-Device-001",
+      "timestamp": "2026-11-08T02:21:36.337130Z",
+      "readings": {
+        "pressure_upstream": 60.95,
+        "pressure_downstream": 55.76,
+        "flow_rate": 53.45,
+        "gate_a_position": 42.5,
+        "gate_b_position": 44.9
+      },
+      "status": "operational"
+    },
+    "captured_at": "2026-11-08T02:21:36.339444Z",
+    "original_payload_bytes": "{\n  \"device_id\": \"HYDROLOGIC-Device-001\",\n  \"timestamp\": \"2026-11-08T02:21:36.337130Z\",\n  \"readings\": {\n    \"pressure_upstream\": 60.95,\n    \"pressure_downstream\": 55.76,\n    \"flow_rate\": 53.45,\n    \"gate_a_position\": 42.5,\n    \"gate_b_position\": 44.9\n  },\n  \"status\": \"operational\"\n}"
+  },
+  {
+    "topic": "hydroficient/grandmarina/device-001/sensors",
+    "payload": {
+      "device_id": "HYDROLOGIC-Device-001",
+      "timestamp": "2026-11-08T02:21:41.339292Z",
+      "readings": {
+        "pressure_upstream": 59.23,
+        "pressure_downstream": 55.12,
+        "flow_rate": 45.96,
+        "gate_a_position": 47.7,
+        "gate_b_position": 47.2
+      },
+      "status": "operational"
+    },
+    "captured_at": "2026-11-08T02:21:41.344190Z",
+    "original_payload_bytes": "{\n  \"device_id\": \"HYDROLOGIC-Device-001\",\n  \"timestamp\": \"2026-11-08T02:21:41.339292Z\",\n  \"readings\": {\n    \"pressure_upstream\": 59.23,\n    \"pressure_downstream\": 55.12,\n    \"flow_rate\": 45.96,\n    \"gate_a_position\": 47.7,\n    \"gate_b_position\": 47.2\n  },\n  \"status\": \"operational\"\n}"
+  }
+]

@@ -1,0 +1,30 @@
+﻿==============================================================
+  ROGUE DEVICE TEST - unauthorized Raspberry Pi
+  Credentials held: certs/ca.pem only (no client cert, no key)
+==============================================================
+
+[ROGUE] Listening for 12 seconds...
+
+[ROGUE] Connected to the broker. Result code: Success
+[ROGUE] Subscribed to 'grandmarina/#' - no device certificate required.
+[ROGUE] Intercepted grandmarina/sensors/pool_spa/telemetry -> pressure=None flow=None
+[ROGUE] Intercepted grandmarina/sensors/kitchen/telemetry -> pressure=None flow=None
+[ROGUE] Intercepted grandmarina/sensors/main_building/telemetry -> pressure=None flow=None
+[ROGUE] Intercepted grandmarina/sensors/pool_spa/telemetry -> pressure=None flow=None
+[ROGUE] Intercepted grandmarina/sensors/main_building/telemetry -> pressure=82.0 flow=45.0
+
+[ROGUE] Published a FAKE 'everything normal' reading. Accepted: True
+[ROGUE] Intercepted grandmarina/sensors/kitchen/telemetry -> pressure=None flow=None
+
+[ROGUE] Reconnecting while claiming the identity 'grandmarina-secure-pub'...
+[ROGUE] Connected to the broker. Result code: Success
+[ROGUE] Subscribed to 'grandmarina/#' - no device certificate required.
+[ROGUE] Connected to the broker. Result code: Success
+[ROGUE] Subscribed to 'grandmarina/#' - no device certificate required.
+[ROGUE] Accepted as 'grandmarina-secure-pub'. The broker cannot tell us apart from the real device.
+
+==============================================================
+  RESULT: 6 live readings intercepted, fake reading accepted,
+  and a legitimate device's identity successfully claimed -
+  all with nothing but the CA certificate.
+==============================================================

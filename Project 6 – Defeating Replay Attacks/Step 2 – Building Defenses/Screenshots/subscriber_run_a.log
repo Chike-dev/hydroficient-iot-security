@@ -1,0 +1,66 @@
+============================================================
+Grand Marina Security Dashboard (Defended)
+============================================================
+Subscribing to: hydroficient/grandmarina/#
+Certificate: certs/device-001.pem
+Max message age: 30 seconds
+============================================================
+C:\Users\chike\Documents\EXTERN Files\Project 6 – Defeating Replay Attacks\Step 2 – Building Defenses\Lab Code\subscriber_defended.py:265: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  client = mqtt.Client(client_id=CLIENT_NAME, **MQTT_CLIENT_ARGS)
+
+[CONNECTING] localhost:8883...
+
+[LISTENING] Waiting for messages (Ctrl+C to stop)...
+
+[SUCCESS] Connected to broker as GrandMarina-Dashboard-Defended
+[INFO] Replay defenses ACTIVE
+[INFO] HMAC verification: ON
+[INFO] Timestamp window: 30 seconds
+[INFO] Sequence tracking: ON
+[INFO] Subscribing to: hydroficient/grandmarina/#
+[SUBSCRIBED] QoS granted: (1,)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 45.09 LPM | Seq: 1
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+  Stats: 1 accepted, 0 rejected (1 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 50.57 LPM | Seq: 2
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+  Stats: 2 accepted, 0 rejected (2 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 51.66 LPM | Seq: 3
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+  Stats: 3 accepted, 0 rejected (3 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 45.26 LPM | Seq: 4
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+  Stats: 4 accepted, 0 rejected (4 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 53.67 LPM | Seq: 5
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+  Stats: 5 accepted, 0 rejected (5 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 45.09 LPM | Seq: 1
+  Failed check: TIMESTAMP
+  Reason: Age: 54.5s (max: 30s)
+  Stats: 5 accepted, 1 rejected (6 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 50.57 LPM | Seq: 2
+  Failed check: TIMESTAMP
+  Reason: Age: 50.5s (max: 30s)
+  Stats: 5 accepted, 2 rejected (7 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 51.66 LPM | Seq: 3
+  Failed check: TIMESTAMP
+  Reason: Age: 46.5s (max: 30s)
+  Stats: 5 accepted, 3 rejected (8 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 45.26 LPM | Seq: 4
+  Failed check: TIMESTAMP
+  Reason: Age: 42.5s (max: 30s)
+  Stats: 5 accepted, 4 rejected (9 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 53.67 LPM | Seq: 5
+  Failed check: TIMESTAMP
+  Reason: Age: 38.5s (max: 30s)
+  Stats: 5 accepted, 5 rejected (10 total)

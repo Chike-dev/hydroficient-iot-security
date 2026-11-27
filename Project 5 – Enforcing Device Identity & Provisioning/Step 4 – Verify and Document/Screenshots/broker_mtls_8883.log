@@ -1,0 +1,59 @@
+﻿1793062186: mosquitto version 2.1.2 starting
+1793062186: Config loaded from mosquitto_mtls.conf.
+1793062186: Bridge support available.
+1793062186: Persistence support available.
+1793062186: TLS support available.
+1793062186: TLS-PSK support available.
+1793062186: Websockets support available.
+1793062186: Opening ipv6 listen socket on port 8883.
+1793062186: Opening ipv4 listen socket on port 8883.
+1793062186: mosquitto version 2.1.2 running
+1793062203: New connection from ::1:55470 on port 8883.
+1793062203: New client connected from ::1:55470 as test-correct-cert (p4, c1, k60, u'HYDROLOGIC-MainBuilding-001').
+1793062203: No will message specified.
+1793062203: Client test-correct-cert negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+1793062203: Sending CONNACK to test-correct-cert (0, 0)
+1793062205: Received DISCONNECT from test-correct-cert
+1793062205: Client test-correct-cert [::1:55470] disconnected.
+1793062205: New connection from ::1:55474 on port 8883.
+1793062205: OpenSSL Error while trying to get the error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1793062205: Client ::1 [::1:55474] disconnected: protocol error.
+1793062206: New connection from ::1:55477 on port 8883.
+1793062206: OpenSSL Error while trying to get the error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1793062206: Client ::1 [::1:55477] disconnected: protocol error.
+1793062208: New connection from ::1:55478 on port 8883.
+1793062208: OpenSSL Error while trying to get the error[0]: error:0A000086:SSL routines::certificate verify failed
+1793062208: Client ::1 [::1:55478] disconnected: protocol error.
+1793062209: New connection from ::1:55481 on port 8883.
+1793062209: OpenSSL Error while trying to get the error[0]: error:0A000086:SSL routines::certificate verify failed
+1793062209: Client ::1 [::1:55481] disconnected: protocol error.
+1793062210: New connection from ::1:55482 on port 8883.
+1793062210: OpenSSL Error while trying to get the error[0]: error:0A000086:SSL routines::certificate verify failed
+1793062210: Client ::1 [::1:55482] disconnected: protocol error.
+1793062211: New connection from ::1:55485 on port 8883.
+1793062211: OpenSSL Error while trying to get the error[0]: error:0A000086:SSL routines::certificate verify failed
+1793062211: Client ::1 [::1:55485] disconnected: protocol error.
+1793062213: New connection from ::1:42852 on port 8883.
+1793062213: New client connected from ::1:42852 as test-correct-cert (p4, c1, k60, u'HYDROLOGIC-MainBuilding-001').
+1793062213: No will message specified.
+1793062213: Client test-correct-cert negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+1793062213: Sending CONNACK to test-correct-cert (0, 0)
+1793062215: Received DISCONNECT from test-correct-cert
+1793062215: Client test-correct-cert [::1:42852] disconnected.
+1793062215: New connection from ::1:39415 on port 8883.
+1793062215: OpenSSL Error while trying to get the error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1793062215: Client ::1 [::1:39415] disconnected: protocol error.
+1793062216: New connection from ::1:39418 on port 8883.
+1793062216: OpenSSL Error while trying to get the error[0]: error:0A0000C7:SSL routines::peer did not return a certificate
+1793062216: Client ::1 [::1:39418] disconnected: protocol error.
+1793062217: New connection from ::1:44519 on port 8883.
+1793062217: OpenSSL Error while trying to get the error[0]: error:0A000086:SSL routines::certificate verify failed
+1793062217: Client ::1 [::1:44519] disconnected: protocol error.
+1793062218: New connection from ::1:44522 on port 8883.
+1793062218: OpenSSL Error while trying to get the error[0]: error:0A000086:SSL routines::certificate verify failed
+1793062218: Client ::1 [::1:44522] disconnected: protocol error.
+1793062219: New connection from ::1:57620 on port 8883.
+1793062219: OpenSSL Error while trying to get the error[0]: error:0A000086:SSL routines::certificate verify failed
+1793062219: Client ::1 [::1:57620] disconnected: protocol error.
+1793062220: New connection from ::1:63904 on port 8883.
+1793062220: OpenSSL Error 

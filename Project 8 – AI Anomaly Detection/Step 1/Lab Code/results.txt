@@ -1,0 +1,57 @@
+Dataset: 1050 points | 1000 normal | 50 anomaly
+
+BASELINE IsolationForest(contamination=0.05): detected=53 TP=39 FP=14 FN=11 | P=0.736 R=0.780 F1=0.757 | train 0.172s
+
+CONTAMINATION SWEEP:
+  cont |  det |      P |      R |     F1
+  0.01 |   11 |  1.000 |  0.220 |  0.361
+  0.03 |   32 |  1.000 |  0.640 |  0.780
+  0.05 |   53 |  0.736 |  0.780 |  0.757
+  0.10 |  105 |  0.381 |  0.800 |  0.516
+  0.20 |  210 |  0.190 |  0.800 |  0.308
+Best contamination by F1: 0.03 (F1=0.780)
+
+N_ESTIMATORS SWEEP:
+ n_est |      P |      R |     F1 |    time
+    50 |  0.698 |  0.740 |  0.718 |  0.066s
+   100 |  0.736 |  0.780 |  0.757 |  0.123s
+   200 |  0.717 |  0.760 |  0.738 |  0.242s
+   500 |  0.717 |  0.760 |  0.738 |  0.630s
+Best n_estimators by F1: 100 (F1=0.757)
+
+MAX_SAMPLES SWEEP:
+ max_s |      P |      R |     F1
+  auto |  0.736 |  0.780 |  0.757
+    64 |  0.585 |  0.620 |  0.602
+   128 |  0.698 |  0.740 |  0.718
+   256 |  0.736 |  0.780 |  0.757
+Best max_samples by F1: auto (F1=0.757)
+
+BEST CONFIG: contamination=0.03, n_estimators=100, max_samples=auto
+metric     |  default |     best |   change
+precision  |    0.736 |    1.000 | +  0.264
+recall     |    0.780 |    0.640 |  -0.140
+f1         |    0.757 |    0.780 | +  0.023
+
+LOF n_neighbors SWEEP:
+ n_nbr |      P |      R |     F1 |    time
+    10 |  0.755 |  0.800 |  0.777 |  0.028s
+    20 |  0.755 |  0.800 |  0.777 |  0.006s
+    50 |  0.755 |  0.800 |  0.777 |  0.011s
+Best LOF n_neighbors by F1: 10 (F1=0.777)
+
+HEAD-TO-HEAD  IF(best) vs LOF(best):
+metric           |       IF |      LOF
+Precision        |    1.000 |    0.755
+Recall           |    0.640 |    0.800
+F1               |    0.780 |    0.777
+Train time       |   0.172s |   0.028s
+Real-time score  |      Yes |       No
+Winner by F1: Isolation Forest
+
+THREE-WAY  IF | LOF | SVM
+Precision    |  1.000 |  0.755 |  0.611
+Recall       |  0.640 |  0.800 |  0.660
+F1           |  0.780 |  0.777 |  0.635
+
+Exported anomaly_model.joblib | test [60,50,45] -> Normal (score 0.186)

@@ -1,0 +1,31 @@
+============================================================
+HYDROLOGIC Sensor Publisher (mTLS)
+============================================================
+Device ID: 001
+Topic: hydroficient/grandmarina/device-001/sensors
+Certificate: certs/device-001.pem
+============================================================
+C:\Users\chike\Documents\EXTERN Files\Project 6 – Defeating Replay Attacks\Step 1 – Understanding Replay Attacks\Lab Code\publisher_mtls.py:108: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  client = mqtt.Client(client_id=CLIENT_NAME, **MQTT_CLIENT_ARGS)
+[TLS] mTLS configured with client certificate
+
+[CONNECTING] localhost:8883...
+[SUCCESS] Connected to broker as HYDROLOGIC-Device-001
+[INFO] Certificate identity verified by broker
+
+[PUBLISHING] Sending sensor readings (Ctrl+C to stop)...
+
+[1] Published: 54.91 LPM
+[PUBLISHED] Message ID: 1
+[PUBLISHED] Message ID: 2
+[2] Published: 45.99 LPM
+[PUBLISHED] Message ID: 3
+[3] Published: 46.4 LPM
+[4] Published: 45.67 LPM
+[PUBLISHED] Message ID: 4
+[5] Published: 54.29 LPM[PUBLISHED] Message ID: 5
+
+[PUBLISHED] Message ID: 6
+[6] Published: 49.56 LPM
+[PUBLISHED] Message ID: 7
+[7] Published: 53.33 LPM

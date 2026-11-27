@@ -1,0 +1,19 @@
+﻿============================================================
+IDENTITY ATTACK SIMULATION
+============================================================
+
+------------------------------------------------------------
+SCENARIO D: Expired Certificate
+------------------------------------------------------------
+  Generating expired client certificate...
+  Done. Expired certificate created (expired yesterday).
+Testing connection with EXPIRED client certificate...
+
+============================================================
+TEST: Expired Certificate
+============================================================
+Expected: Connection rejected
+Actual:   CONNECTION FAILED
+Error:    Connection failed with rc=-1
+
+>>> TEST PASSED - Connection was correctly rejected <<<

@@ -1,0 +1,21 @@
+﻿==============================================================
+  ROGUE DEVICE TEST - unauthorized Raspberry Pi
+  Credentials held: certs/ca.pem only (no client cert, no key)
+==============================================================
+
+[ROGUE] Listening for 12 seconds...
+
+python.exe : Traceback (most recent call last):
+At line:5 char:1
++ & "C:\Users\chike\anaconda3\python.exe" "$s1\rogue_device.py" 2>&1 |  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\chike\Documents\EXTERN Files\Project 5 – Enforcing Device Identity & Provisioning\Step 1 – The 
+Identity Problem\rogue_device.py", line 87, in <module>
+    result.wait_for_publish(5)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\chike\anaconda3\Lib\site-packages\paho\mqtt\client.py", line 554, in wait_for_publish
+    raise RuntimeError(f'Message publish failed: {error_string(self.rc)}')
+RuntimeError: Message publish failed: The client is not currently connected.

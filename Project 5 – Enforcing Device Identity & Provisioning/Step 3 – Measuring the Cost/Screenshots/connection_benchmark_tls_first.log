@@ -1,0 +1,81 @@
+C:\Users\chike\Documents\EXTERN Files\Project 5 – Enforcing Device Identity & Provisioning\Step 3 – Measuring the Cost\Lab Code\mtls_benchmark.py:86: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  client = mqtt.Client(
+============================================================
+mTLS Benchmark: Connection Time
+============================================================
+Running 20 connection trials for each mode...
+Warm-up per side: 5 | Order: tls-first
+
+Testing One-Way TLS (port 8883)...
+  (5 warm-up trials, discarded)
+  Warm-up 1: 12.2 ms (discarded)
+  Warm-up 2: 28.1 ms (discarded)
+  Warm-up 3: 30.2 ms (discarded)
+  Warm-up 4: 7.7 ms (discarded)
+  Warm-up 5: 5.0 ms (discarded)
+  Trial 1: 29.8 ms
+  Trial 2: 5.3 ms
+  Trial 3: 8.5 ms
+  Trial 4: 6.3 ms
+  Trial 5: 4.5 ms
+  Trial 6: 5.0 ms
+  Trial 7: 4.7 ms
+  Trial 8: 28.4 ms
+  Trial 9: 4.4 ms
+  Trial 10: 8.5 ms
+  Trial 11: 27.3 ms
+  Trial 12: 28.7 ms
+  Trial 13: 6.1 ms
+  Trial 14: 26.9 ms
+  Trial 15: 29.9 ms
+  Trial 16: 24.9 ms
+  Trial 17: 26.7 ms
+  Trial 18: 6.3 ms
+  Trial 19: 30.2 ms
+  Trial 20: 4.1 ms
+
+Testing Mutual TLS (port 8884)...
+  (5 warm-up trials, discarded)
+  Warm-up 1: 28.4 ms (discarded)
+  Warm-up 2: 25.6 ms (discarded)
+  Warm-up 3: 8.2 ms (discarded)
+  Warm-up 4: 9.6 ms (discarded)
+  Warm-up 5: 7.5 ms (discarded)
+  Trial 1: 29.4 ms
+  Trial 2: 11.1 ms
+  Trial 3: 33.1 ms
+  Trial 4: 28.2 ms
+  Trial 5: 4.8 ms
+  Trial 6: 31.1 ms
+  Trial 7: 25.3 ms
+  Trial 8: 7.6 ms
+  Trial 9: 8.6 ms
+  Trial 10: 8.7 ms
+  Trial 11: 29.7 ms
+  Trial 12: 26.4 ms
+  Trial 13: 26.4 ms
+  Trial 14: 29.6 ms
+  Trial 15: 29.2 ms
+  Trial 16: 10.3 ms
+  Trial 17: 10.6 ms
+  Trial 18: 4.6 ms
+  Trial 19: 8.1 ms
+  Trial 20: 8.0 ms
+
+============================================================
+  Connection Time Comparison
+============================================================
+  Trials: 20
+
+  One-Way TLS:
+    Average: 15.8 ms
+    Median: 8.5 ms
+    Min: 4.1 ms | Max: 30.2 ms
+
+  Mutual TLS:
+    Average: 18.5 ms
+    Median: 18.2 ms
+    Min: 4.6 ms | Max: 33.1 ms
+
+  Overhead: +2.7 ms (+17.2%)
+============================================================

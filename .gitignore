@@ -1,0 +1,21 @@
+# ─── Private key material (lab certs are regenerable from the generate_*certs.py scripts) ───
+*-key.pem
+*.key
+*.p12
+*.pfx
+
+# ─── Python artifacts ───
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ─── Editor / backup / OS cruft ───
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# ─── Internal working notes (not part of the portfolio) ───
+_HANDOFF_externship_state.txt

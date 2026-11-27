@@ -1,0 +1,26 @@
+============================================================
+REPLAY ATTACK TOOL - Replay Mode
+============================================================
+Loaded 3 captured messages
+============================================================
+C:\Users\chike\Documents\EXTERN Files\Project 6 – Defeating Replay Attacks\Step 2 – Building Defenses\Lab Code\replay_attacker.py:175: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  client = mqtt.Client(client_id="replay-attacker", **MQTT_CLIENT_ARGS)
+
+[CONNECTING] localhost:8883...
+
+[REPLAYING] Sending captured messages...
+
+[REPLAYING 1/3] Topic: hydroficient/grandmarina/device-001/sensors
+  Originally captured: 2026-11-08T02:44:15.188224Z
+  Replayed at: 2026-11-08T02:44:26.491193Z
+
+[REPLAYING 2/3] Topic: hydroficient/grandmarina/device-001/sensors
+  Originally captured: 2026-11-08T02:44:20.188936Z
+  Replayed at: 2026-11-08T02:44:27.492866Z
+
+[REPLAYING 3/3] Topic: hydroficient/grandmarina/device-001/sensors
+  Originally captured: 2026-11-08T02:44:25.189989Z
+  Replayed at: 2026-11-08T02:44:28.494116Z
+
+[DONE] Replayed 3 messages
+[NOTE] Check your subscriber — did it accept them all?

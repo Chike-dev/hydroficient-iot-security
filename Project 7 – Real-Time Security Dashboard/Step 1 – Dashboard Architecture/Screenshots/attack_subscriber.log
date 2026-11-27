@@ -1,0 +1,282 @@
+============================================================
+Grand Marina Security Dashboard (Live)
+============================================================
+Subscribing to: hydroficient/grandmarina/#
+Certificate: certs/device-001.pem
+Max message age: 30 seconds
+Dashboard: http://localhost:8000
+============================================================
+2026-11-08 07:40:13,705 - DASHBOARD - Starting Dashboard Server...
+2026-11-08 07:40:13,755 - DASHBOARD - HTTP server running on http://localhost:8000
+2026-11-08 07:40:14,620 - DASHBOARD - server listening on [::1]:8765
+2026-11-08 07:40:14,620 - DASHBOARD - server listening on 127.0.0.1:8765
+2026-11-08 07:40:14,620 - DASHBOARD - WebSocket server running on ws://localhost:8765
+2026-11-08 07:40:15,249 - DASHBOARD - connection open
+2026-11-08 07:40:15,250 - DASHBOARD - Dashboard client connected. Total clients: 1
+C:\Users\chike\Documents\EXTERN Files\Project 7 – Real-Time Security Dashboard\Step 1 – Dashboard Architecture\Lab Code\subscriber_dashboard.py:310: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  client = mqtt.Client(client_id=CLIENT_NAME, **MQTT_CLIENT_ARGS)
+
+[CONNECTING] localhost:8883...
+[LISTENING] Waiting for messages (Ctrl+C to stop)...
+
+[SUCCESS] Connected to broker as GrandMarina-Dashboard-Live
+[INFO] Replay defenses ACTIVE
+[INFO] HMAC verification: ON
+[INFO] Timestamp window: 30 seconds
+[INFO] Sequence tracking: ON
+[INFO] Live dashboard: ON
+[INFO] Subscribing to: hydroficient/grandmarina/#
+[SUBSCRIBED] QoS granted: (1,)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 48.69 LPM | Seq: 1
+  HMAC: PASS | Timestamp: PASS (Age: 0.1s (max: 30s)) | Sequence: PASS
+2026-11-08 07:40:19,002 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 1 accepted, 0 rejected (1 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 51.14 LPM | Seq: 2
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:40:23,943 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 2 accepted, 0 rejected (2 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 51.02 LPM | Seq: 3
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:40:28,945 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 3 accepted, 0 rejected (3 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 47.61 LPM | Seq: 4
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:40:33,947 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 4 accepted, 0 rejected (4 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 46.86 LPM | Seq: 5
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:40:38,950 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 5 accepted, 0 rejected (5 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:40:43,835 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 5 accepted, 1 rejected (6 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 46.55 LPM | Seq: 6
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:40:43,952 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 6 accepted, 1 rejected (7 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 47.61 LPM | Seq: 4
+  Failed check: SEQUENCE
+  Reason: Sequence 4 <= last seen 6
+2026-11-08 07:40:47,187 - DASHBOARD - REJECTED: Replay Attack from HYDROLOGIC-Device-001
+  Stats: 6 accepted, 2 rejected (8 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 54.77 LPM | Seq: 7
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:40:48,953 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 7 accepted, 2 rejected (9 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:40:50,223 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 7 accepted, 3 rejected (10 total)
+2026-11-08 07:40:51,684 - DASHBOARD - connection open
+2026-11-08 07:40:51,684 - DASHBOARD - Dashboard client connected. Total clients: 2
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:40:52,723 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 7 accepted, 4 rejected (11 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 45.53 LPM | Seq: 8
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:40:53,955 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 8 accepted, 4 rejected (12 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:40:55,226 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 8 accepted, 5 rejected (13 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:40:57,727 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 8 accepted, 6 rejected (14 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 53.78 LPM | Seq: 9
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:40:58,956 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 9 accepted, 6 rejected (15 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:00,228 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 9 accepted, 7 rejected (16 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:02,729 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 9 accepted, 8 rejected (17 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 52.53 LPM | Seq: 10
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:41:03,960 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 10 accepted, 8 rejected (18 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:05,265 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 10 accepted, 9 rejected (19 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:07,733 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 10 accepted, 10 rejected (20 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 47.88 LPM | Seq: 11
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:41:08,968 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 11 accepted, 10 rejected (21 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:10,234 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 11 accepted, 11 rejected (22 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:12,735 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 11 accepted, 12 rejected (23 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 51.07 LPM | Seq: 12
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:41:13,969 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 12 accepted, 12 rejected (24 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:15,236 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 12 accepted, 13 rejected (25 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:17,739 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 12 accepted, 14 rejected (26 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 53.86 LPM | Seq: 13
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:41:18,972 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 13 accepted, 14 rejected (27 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:20,243 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 13 accepted, 15 rejected (28 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:22,745 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 13 accepted, 16 rejected (29 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 50.81 LPM | Seq: 14
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:41:23,975 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 14 accepted, 16 rejected (30 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:25,248 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 14 accepted, 17 rejected (31 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:27,753 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 14 accepted, 18 rejected (32 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 50.88 LPM | Seq: 15
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:41:28,976 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 15 accepted, 18 rejected (33 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:30,254 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 15 accepted, 19 rejected (34 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:32,757 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 15 accepted, 20 rejected (35 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 51.46 LPM | Seq: 16
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:41:33,980 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 16 accepted, 20 rejected (36 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:35,257 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 16 accepted, 21 rejected (37 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:37,759 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 16 accepted, 22 rejected (38 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 49.17 LPM | Seq: 17
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:41:38,981 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 17 accepted, 22 rejected (39 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:40,263 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 17 accepted, 23 rejected (40 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:42,766 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 17 accepted, 24 rejected (41 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 45.49 LPM | Seq: 18
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:41:43,984 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 18 accepted, 24 rejected (42 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:45,267 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 18 accepted, 25 rejected (43 total)
+
+[REJECTED] Device: HYDROLOGIC-Device-001 | Flow: 0.0 LPM | Seq: 99999
+  Failed check: HMAC
+  Reason: HMAC mismatch
+2026-11-08 07:41:47,768 - DASHBOARD - REJECTED: Message Tampering from HYDROLOGIC-Device-001
+  Stats: 18 accepted, 26 rejected (44 total)
+
+[ACCEPTED] Device: HYDROLOGIC-Device-001 | Flow: 52.12 LPM | Seq: 19
+  HMAC: PASS | Timestamp: PASS (Age: 0.0s (max: 30s)) | Sequence: PASS
+2026-11-08 07:41:48,989 - DASHBOARD - Valid message from HYDROLOGIC-Device-001
+  Stats: 19 accepted, 26 rejected (45 total)

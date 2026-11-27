@@ -1,0 +1,37 @@
+C:\Users\chike\Documents\EXTERN Files\Project 5 – Enforcing Device Identity & Provisioning\Step 3 – Measuring the Cost\Lab Code\mtls_benchmark.py:242: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  sub_client = mqtt.Client(client_id=f"bench-sub-{port}", **MQTT_CLIENT_ARGS)
+C:\Users\chike\Documents\EXTERN Files\Project 5 – Enforcing Device Identity & Provisioning\Step 3 – Measuring the Cost\Lab Code\mtls_benchmark.py:265: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  pub_client = mqtt.Client(client_id=f"bench-pub-{port}", **MQTT_CLIENT_ARGS)
+============================================================
+mTLS Benchmark: Message Latency
+============================================================
+Sending 50 messages for each mode...
+Warm-up per side: 10 messages | Order: mtls-first
+
+Testing Mutual TLS (port 8884)...
+  (10 warm-up messages, discarded)
+  Connected. Publishing 60 messages (10 warm-up + 50 measured)...
+  Average latency: 0.9 ms
+
+Testing One-Way TLS (port 8883)...
+  (10 warm-up messages, discarded)
+  Connected. Publishing 60 messages (10 warm-up + 50 measured)...
+  Average latency: 0.8 ms
+
+============================================================
+  Message Latency Comparison
+============================================================
+  Messages: 50
+
+  One-Way TLS:
+    Average: 0.8 ms
+    Median: 0.8 ms
+    Min: 0.4 ms | Max: 1.8 ms
+
+  Mutual TLS:
+    Average: 0.9 ms
+    Median: 0.8 ms
+    Min: 0.4 ms | Max: 1.7 ms
+
+  Overhead: +0.0 ms (+5.5%)
+============================================================

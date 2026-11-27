@@ -1,0 +1,113 @@
+
+============================================================
+EXPERIMENT: Defense=none vs Attack=immediate
+============================================================
+
+[STEP 1] Generating 5 legitimate messages...
+  Message 1: seq=1, flow=48.04 LPM
+  Message 2: seq=2, flow=47.0 LPM
+  Message 3: seq=3, flow=54.62 LPM
+  Message 4: seq=4, flow=54.2 LPM
+  Message 5: seq=5, flow=54.06 LPM
+
+[STEP 2] Processing legitimate messages through subscriber...
+  [ACCEPTED] seq=1 - No defenses active
+  [ACCEPTED] seq=2 - No defenses active
+  [ACCEPTED] seq=3 - No defenses active
+  [ACCEPTED] seq=4 - No defenses active
+  [ACCEPTED] seq=5 - No defenses active
+
+[STEP 3] Creating immediate replay attack...
+  Replaying 5 messages (2s delay)
+
+[STEP 4] Running attack...
+  [ACCEPTED] seq=1 - No defenses active
+  [ACCEPTED] seq=2 - No defenses active
+  [ACCEPTED] seq=3 - No defenses active
+  [ACCEPTED] seq=4 - No defenses active
+  [ACCEPTED] seq=5 - No defenses active
+
+[RESULTS]
+  Messages tested: 5
+  Accepted: 5
+  Rejected: 0
+  Rejection rate: 0%
+
+============================================================
+EXPERIMENT: Defense=none vs Attack=delayed
+============================================================
+
+[STEP 1] Generating 5 legitimate messages...
+  Message 1: seq=1, flow=53.76 LPM
+  Message 2: seq=2, flow=53.29 LPM
+  Message 3: seq=3, flow=49.79 LPM
+  Message 4: seq=4, flow=50.92 LPM
+  Message 5: seq=5, flow=45.93 LPM
+
+[STEP 2] Processing legitimate messages through subscriber...
+  [ACCEPTED] seq=1 - No defenses active
+  [ACCEPTED] seq=2 - No defenses active
+  [ACCEPTED] seq=3 - No defenses active
+  [ACCEPTED] seq=4 - No defenses active
+  [ACCEPTED] seq=5 - No defenses active
+
+[STEP 3] Creating delayed replay attack...
+  Replaying 5 messages (simulating 60s delay)
+
+[STEP 4] Running attack...
+  [ACCEPTED] seq=1 - No defenses active
+  [ACCEPTED] seq=2 - No defenses active
+  [ACCEPTED] seq=3 - No defenses active
+  [ACCEPTED] seq=4 - No defenses active
+  [ACCEPTED] seq=5 - No defenses active
+
+[RESULTS]
+  Messages tested: 5
+  Accepted: 5
+  Rejected: 0
+  Rejection rate: 0%
+
+============================================================
+EXPERIMENT: Defense=none vs Attack=modified
+============================================================
+
+[STEP 1] Generating 5 legitimate messages...
+  Message 1: seq=1, flow=49.12 LPM
+  Message 2: seq=2, flow=53.31 LPM
+  Message 3: seq=3, flow=48.3 LPM
+  Message 4: seq=4, flow=50.95 LPM
+  Message 5: seq=5, flow=53.66 LPM
+
+[STEP 2] Processing legitimate messages through subscriber...
+  [ACCEPTED] seq=1 - No defenses active
+  [ACCEPTED] seq=2 - No defenses active
+  [ACCEPTED] seq=3 - No defenses active
+  [ACCEPTED] seq=4 - No defenses active
+  [ACCEPTED] seq=5 - No defenses active
+
+[STEP 3] Creating modified replay attack...
+  Replaying 5 MODIFIED messages
+
+[STEP 4] Running attack...
+  [ACCEPTED] seq=6 - No defenses active
+  [ACCEPTED] seq=7 - No defenses active
+  [ACCEPTED] seq=8 - No defenses active
+  [ACCEPTED] seq=9 - No defenses active
+  [ACCEPTED] seq=10 - No defenses active
+
+[RESULTS]
+  Messages tested: 5
+  Accepted: 5
+  Rejected: 0
+  Rejection rate: 0%
+
+============================================================
+EXPERIMENT SUMMARY
+============================================================
+Defense      Attack       Accepted   Rejected   Rate    
+----------------------------------------------------
+none         immediate    5          0          0%
+none         delayed      5          0          0%
+none         modified     5          0          0%
+
+[SAVED] Results saved to experiment_results.json

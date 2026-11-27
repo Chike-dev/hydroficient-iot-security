@@ -1,0 +1,187 @@
+============================================================
+Grand Marina Security Dashboard (mTLS)
+============================================================
+Subscribing to: hydroficient/grandmarina/#
+Certificate: certs/device-001.pem
+============================================================
+C:\Users\chike\Documents\EXTERN Files\Project 6 – Defeating Replay Attacks\Step 1 – Understanding Replay Attacks\Lab Code\subscriber_mtls.py:100: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  client = mqtt.Client(client_id=CLIENT_NAME, **MQTT_CLIENT_ARGS)
+[TLS] mTLS configured with client certificate
+
+[CONNECTING] localhost:8883...
+
+[LISTENING] Waiting for messages (Ctrl+C to stop)...
+
+[SUCCESS] Connected to broker as GrandMarina-Dashboard
+[INFO] Subscribing to: hydroficient/grandmarina/#
+[SUBSCRIBED] QoS granted: (1,)
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:20:45
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 54.91 LPM
+  Pressure (Up): 58.68 PSI
+  Pressure (Down): 56.94 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:20:50
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 45.99 LPM
+  Pressure (Up): 60.65 PSI
+  Pressure (Down): 56.95 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:20:55
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 46.4 LPM
+  Pressure (Up): 61.87 PSI
+  Pressure (Down): 56.29 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:21:00
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 45.67 LPM
+  Pressure (Up): 61.47 PSI
+  Pressure (Down): 54.46 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:21:05
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 54.29 LPM
+  Pressure (Up): 59.85 PSI
+  Pressure (Down): 56.53 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:21:10
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 49.56 LPM
+  Pressure (Up): 60.01 PSI
+  Pressure (Down): 56.02 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:21:15
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 53.33 LPM
+  Pressure (Up): 61.32 PSI
+  Pressure (Down): 57.62 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:21:21
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 51.57 LPM
+  Pressure (Up): 59.27 PSI
+  Pressure (Down): 57.72 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:21:26
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 50.81 LPM
+  Pressure (Up): 59.42 PSI
+  Pressure (Down): 56.24 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:21:31
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 53.14 LPM
+  Pressure (Up): 58.73 PSI
+  Pressure (Down): 55.29 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:21:36
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 53.45 LPM
+  Pressure (Up): 60.95 PSI
+  Pressure (Down): 55.76 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:21:41
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 45.96 LPM
+  Pressure (Up): 59.23 PSI
+  Pressure (Down): 55.12 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:22:17
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 51.57 LPM
+  Pressure (Up): 59.27 PSI
+  Pressure (Down): 57.72 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:22:18
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 50.81 LPM
+  Pressure (Up): 59.42 PSI
+  Pressure (Down): 56.24 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:22:19
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 53.14 LPM
+  Pressure (Up): 58.73 PSI
+  Pressure (Down): 55.29 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:22:20
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 53.45 LPM
+  Pressure (Up): 60.95 PSI
+  Pressure (Down): 55.76 PSI
+  Status: operational
+
+==================================================
+[RECEIVED] Topic: hydroficient/grandmarina/device-001/sensors
+[TIME] 18:22:21
+--------------------------------------------------
+  Device: HYDROLOGIC-Device-001
+  Flow Rate: 45.96 LPM
+  Pressure (Up): 59.23 PSI
+  Pressure (Down): 55.12 PSI
+  Status: operational

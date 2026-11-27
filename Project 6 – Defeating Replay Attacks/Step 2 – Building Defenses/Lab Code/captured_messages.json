@@ -1,0 +1,59 @@
+[
+  {
+    "topic": "hydroficient/grandmarina/device-001/sensors",
+    "payload": {
+      "device_id": "HYDROLOGIC-Device-001",
+      "timestamp": "2026-11-08T02:44:15.186864Z",
+      "sequence": 1,
+      "readings": {
+        "pressure_upstream": 60.08,
+        "pressure_downstream": 56.04,
+        "flow_rate": 48.46,
+        "gate_a_position": 47.9,
+        "gate_b_position": 45.2
+      },
+      "status": "operational",
+      "hmac": "4ca47f5d81e7a1fa0d116ff139079247bd738a00b3ee1a41ca875157a6f4a737"
+    },
+    "captured_at": "2026-11-08T02:44:15.188224Z",
+    "original_payload_bytes": "{\n  \"device_id\": \"HYDROLOGIC-Device-001\",\n  \"timestamp\": \"2026-11-08T02:44:15.186864Z\",\n  \"sequence\": 1,\n  \"readings\": {\n    \"pressure_upstream\": 60.08,\n    \"pressure_downstream\": 56.04,\n    \"flow_rate\": 48.46,\n    \"gate_a_position\": 47.9,\n    \"gate_b_position\": 45.2\n  },\n  \"status\": \"operational\",\n  \"hmac\": \"4ca47f5d81e7a1fa0d116ff139079247bd738a00b3ee1a41ca875157a6f4a737\"\n}"
+  },
+  {
+    "topic": "hydroficient/grandmarina/device-001/sensors",
+    "payload": {
+      "device_id": "HYDROLOGIC-Device-001",
+      "timestamp": "2026-11-08T02:44:20.188043Z",
+      "sequence": 2,
+      "readings": {
+        "pressure_upstream": 58.59,
+        "pressure_downstream": 56.04,
+        "flow_rate": 54.64,
+        "gate_a_position": 45.1,
+        "gate_b_position": 47.9
+      },
+      "status": "operational",
+      "hmac": "315c29138c33bdee2a9156cf96d1039f627e6f07532381e8d4276112dbe2d575"
+    },
+    "captured_at": "2026-11-08T02:44:20.188936Z",
+    "original_payload_bytes": "{\n  \"device_id\": \"HYDROLOGIC-Device-001\",\n  \"timestamp\": \"2026-11-08T02:44:20.188043Z\",\n  \"sequence\": 2,\n  \"readings\": {\n    \"pressure_upstream\": 58.59,\n    \"pressure_downstream\": 56.04,\n    \"flow_rate\": 54.64,\n    \"gate_a_position\": 45.1,\n    \"gate_b_position\": 47.9\n  },\n  \"status\": \"operational\",\n  \"hmac\": \"315c29138c33bdee2a9156cf96d1039f627e6f07532381e8d4276112dbe2d575\"\n}"
+  },
+  {
+    "topic": "hydroficient/grandmarina/device-001/sensors",
+    "payload": {
+      "device_id": "HYDROLOGIC-Device-001",
+      "timestamp": "2026-11-08T02:44:25.189196Z",
+      "sequence": 3,
+      "readings": {
+        "pressure_upstream": 58.85,
+        "pressure_downstream": 55.88,
+        "flow_rate": 45.17,
+        "gate_a_position": 44.1,
+        "gate_b_position": 43.1
+      },
+      "status": "operational",
+      "hmac": "9eebdb66b8ffc465e08884df42e92dd1df377b5c36386e36fa5ae389db4fe480"
+    },
+    "captured_at": "2026-11-08T02:44:25.189989Z",
+    "original_payload_bytes": "{\n  \"device_id\": \"HYDROLOGIC-Device-001\",\n  \"timestamp\": \"2026-11-08T02:44:25.189196Z\",\n  \"sequence\": 3,\n  \"readings\": {\n    \"pressure_upstream\": 58.85,\n    \"pressure_downstream\": 55.88,\n    \"flow_rate\": 45.17,\n    \"gate_a_position\": 44.1,\n    \"gate_b_position\": 43.1\n  },\n  \"status\": \"operational\",\n  \"hmac\": \"9eebdb66b8ffc465e08884df42e92dd1df377b5c36386e36fa5ae389db4fe480\"\n}"
+  }
+]

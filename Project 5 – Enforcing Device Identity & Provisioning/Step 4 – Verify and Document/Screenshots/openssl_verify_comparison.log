@@ -1,0 +1,25 @@
+--- certs/device-001.pem ---
+certs/device-001.pem: OK
+subject=C=US, ST=California, O=Hydroficient, OU=IoT Devices, CN=HYDROLOGIC-MainBuilding-001
+issuer=C=US, ST=California, O=Hydroficient, CN=Hydroficient IoT CA
+notBefore=Oct 21 20:43:21 2026 GMT
+notAfter=Oct 21 20:43:21 2027 GMT
+
+--- certs/wrong-device.pem ---
+C=XX, O=Rogue Org, CN=rogue-device
+error 20 at 0 depth lookup: unable to get local issuer certificate
+error certs/wrong-device.pem: verification failed
+subject=C=XX, O=Rogue Org, CN=rogue-device
+issuer=C=XX, O=Rogue Org, CN=Rogue CA
+notBefore=Oct 27 00:50:08 2026 GMT
+notAfter=Oct 27 00:50:08 2027 GMT
+
+--- certs/expired-device.pem ---
+C=US, O=Hydroficient, CN=expired-device
+error 10 at 0 depth lookup: certificate has expired
+error certs/expired-device.pem: verification failed
+subject=C=US, O=Hydroficient, CN=expired-device
+issuer=C=US, ST=California, O=Hydroficient, CN=Hydroficient IoT CA
+notBefore=Sep 27 00:50:10 2026 GMT
+notAfter=Oct 26 00:50:10 2026 GMT
+

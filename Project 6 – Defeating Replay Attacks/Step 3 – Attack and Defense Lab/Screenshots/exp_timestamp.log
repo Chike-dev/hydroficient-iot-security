@@ -1,0 +1,113 @@
+
+============================================================
+EXPERIMENT: Defense=timestamp vs Attack=immediate
+============================================================
+
+[STEP 1] Generating 5 legitimate messages...
+  Message 1: seq=1, flow=46.13 LPM
+  Message 2: seq=2, flow=53.29 LPM
+  Message 3: seq=3, flow=54.45 LPM
+  Message 4: seq=4, flow=53.12 LPM
+  Message 5: seq=5, flow=46.24 LPM
+
+[STEP 2] Processing legitimate messages through subscriber...
+  [ACCEPTED] seq=1 - All checks passed
+  [ACCEPTED] seq=2 - All checks passed
+  [ACCEPTED] seq=3 - All checks passed
+  [ACCEPTED] seq=4 - All checks passed
+  [ACCEPTED] seq=5 - All checks passed
+
+[STEP 3] Creating immediate replay attack...
+  Replaying 5 messages (2s delay)
+
+[STEP 4] Running attack...
+  [ACCEPTED] seq=1 - All checks passed
+  [ACCEPTED] seq=2 - All checks passed
+  [ACCEPTED] seq=3 - All checks passed
+  [ACCEPTED] seq=4 - All checks passed
+  [ACCEPTED] seq=5 - All checks passed
+
+[RESULTS]
+  Messages tested: 5
+  Accepted: 5
+  Rejected: 0
+  Rejection rate: 0%
+
+============================================================
+EXPERIMENT: Defense=timestamp vs Attack=delayed
+============================================================
+
+[STEP 1] Generating 5 legitimate messages...
+  Message 1: seq=1, flow=47.08 LPM
+  Message 2: seq=2, flow=46.82 LPM
+  Message 3: seq=3, flow=51.93 LPM
+  Message 4: seq=4, flow=49.18 LPM
+  Message 5: seq=5, flow=50.61 LPM
+
+[STEP 2] Processing legitimate messages through subscriber...
+  [ACCEPTED] seq=1 - All checks passed
+  [ACCEPTED] seq=2 - All checks passed
+  [ACCEPTED] seq=3 - All checks passed
+  [ACCEPTED] seq=4 - All checks passed
+  [ACCEPTED] seq=5 - All checks passed
+
+[STEP 3] Creating delayed replay attack...
+  Replaying 5 messages (simulating 60s delay)
+
+[STEP 4] Running attack...
+  [REJECTED] seq=1 - Message too old (60.0s > 30s)
+  [REJECTED] seq=2 - Message too old (60.0s > 30s)
+  [REJECTED] seq=3 - Message too old (60.0s > 30s)
+  [REJECTED] seq=4 - Message too old (60.0s > 30s)
+  [REJECTED] seq=5 - Message too old (60.0s > 30s)
+
+[RESULTS]
+  Messages tested: 5
+  Accepted: 0
+  Rejected: 5
+  Rejection rate: 100%
+
+============================================================
+EXPERIMENT: Defense=timestamp vs Attack=modified
+============================================================
+
+[STEP 1] Generating 5 legitimate messages...
+  Message 1: seq=1, flow=53.01 LPM
+  Message 2: seq=2, flow=47.48 LPM
+  Message 3: seq=3, flow=49.64 LPM
+  Message 4: seq=4, flow=46.21 LPM
+  Message 5: seq=5, flow=52.56 LPM
+
+[STEP 2] Processing legitimate messages through subscriber...
+  [ACCEPTED] seq=1 - All checks passed
+  [ACCEPTED] seq=2 - All checks passed
+  [ACCEPTED] seq=3 - All checks passed
+  [ACCEPTED] seq=4 - All checks passed
+  [ACCEPTED] seq=5 - All checks passed
+
+[STEP 3] Creating modified replay attack...
+  Replaying 5 MODIFIED messages
+
+[STEP 4] Running attack...
+  [ACCEPTED] seq=6 - All checks passed
+  [ACCEPTED] seq=7 - All checks passed
+  [ACCEPTED] seq=8 - All checks passed
+  [ACCEPTED] seq=9 - All checks passed
+  [ACCEPTED] seq=10 - All checks passed
+
+[RESULTS]
+  Messages tested: 5
+  Accepted: 5
+  Rejected: 0
+  Rejection rate: 0%
+
+============================================================
+EXPERIMENT SUMMARY
+============================================================
+Defense      Attack       Accepted   Rejected   Rate    
+----------------------------------------------------
+timestamp    immediate    5          0          0%
+timestamp    delayed      0          5          100%
+timestamp    modified     5          0          0%
+
+[SAVED] Results saved to experiment_results.json

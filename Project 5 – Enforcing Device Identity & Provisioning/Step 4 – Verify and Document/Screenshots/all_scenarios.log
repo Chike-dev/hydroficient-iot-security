@@ -1,0 +1,69 @@
+﻿============================================================
+IDENTITY ATTACK SIMULATION SUITE
+The Grand Marina Hotel - mTLS Testing
+============================================================
+
+------------------------------------------------------------
+SCENARIO A: Correct Client Certificate
+------------------------------------------------------------
+Testing connection with valid device-001 certificate...
+
+============================================================
+TEST: Valid Client Certificate
+============================================================
+Expected: Connection succeeds
+Actual:   CONNECTION SUCCEEDED
+
+>>> TEST PASSED - Connection succeeded as expected <<<
+
+------------------------------------------------------------
+SCENARIO B: No Client Certificate
+------------------------------------------------------------
+Testing connection WITHOUT any client certificate...
+
+============================================================
+TEST: No Client Certificate
+============================================================
+Expected: Connection rejected
+Actual:   CONNECTION FAILED
+Error:    Connection failed with rc=-1
+
+>>> TEST PASSED - Connection was correctly rejected <<<
+
+------------------------------------------------------------
+SCENARIO C: Certificate from Wrong CA
+------------------------------------------------------------
+Testing connection with certificate signed by DIFFERENT CA...
+
+============================================================
+TEST: Wrong CA Certificate
+============================================================
+Expected: Connection rejected
+Actual:   CONNECTION FAILED
+Error:    Connection failed with rc=-1
+
+>>> TEST PASSED - Connection was correctly rejected <<<
+
+------------------------------------------------------------
+SCENARIO D: Expired Certificate
+------------------------------------------------------------
+Testing connection with EXPIRED client certificate...
+
+============================================================
+TEST: Expired Certificate
+============================================================
+Expected: Connection rejected
+Actual:   CONNECTION FAILED
+Error:    Connection failed with rc=-1
+
+>>> TEST PASSED - Connection was correctly rejected <<<
+
+============================================================
+TEST SUMMARY
+============================================================
+  A: Correct cert: PASS
+  B: No cert: PASS
+  C: Wrong CA: PASS
+  D: Expired: PASS
+
+  Total: 4/4 tests passed

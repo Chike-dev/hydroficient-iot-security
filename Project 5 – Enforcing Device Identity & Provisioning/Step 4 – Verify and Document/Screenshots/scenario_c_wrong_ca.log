@@ -1,0 +1,19 @@
+﻿============================================================
+IDENTITY ATTACK SIMULATION
+============================================================
+
+------------------------------------------------------------
+SCENARIO C: Certificate from Wrong CA
+------------------------------------------------------------
+  Generating rogue CA and client certificate...
+  Done. Rogue CA and device certificate created.
+Testing connection with certificate signed by DIFFERENT CA...
+
+============================================================
+TEST: Wrong CA Certificate
+============================================================
+Expected: Connection rejected
+Actual:   CONNECTION FAILED
+Error:    Connection failed with rc=-1
+
+>>> TEST PASSED - Connection was correctly rejected <<<

@@ -1,0 +1,22 @@
+============================================================
+REPLAY ATTACK TOOL - Capture Mode
+============================================================
+Target: 5 messages
+Output: captured_messages.json
+============================================================
+C:\Users\chike\Documents\EXTERN Files\Project 6 – Defeating Replay Attacks\Step 1 – Understanding Replay Attacks\Lab Code\replay_attacker.py:114: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  client = mqtt.Client(client_id="replay-attacker-capture", **MQTT_CLIENT_ARGS)
+
+[CONNECTING] localhost:8883...
+[LISTENING] Waiting for messages to capture...
+
+[CONNECTED] Listening on: hydroficient/grandmarina/#
+[CAPTURED 1/5] HYDROLOGIC-Device-001 - 51.57 LPM
+[CAPTURED 2/5] HYDROLOGIC-Device-001 - 50.81 LPM
+[CAPTURED 3/5] HYDROLOGIC-Device-001 - 53.14 LPM
+[CAPTURED 4/5] HYDROLOGIC-Device-001 - 53.45 LPM
+[CAPTURED 5/5] HYDROLOGIC-Device-001 - 45.96 LPM
+
+[DONE] Captured 5 messages
+[SAVED] captured_messages.json
+[SAVED] 5 messages saved to captured_messages.json

@@ -1,0 +1,802 @@
+[
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870612+00:00",
+    "counter": 39,
+    "pressure_upstream": 80.2,
+    "pressure_downstream": 80.8,
+    "flow_rate": 37.8
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870737+00:00",
+    "counter": 62,
+    "pressure_upstream": 79.5,
+    "pressure_downstream": 82.5,
+    "flow_rate": 30.1
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870465+00:00",
+    "counter": 14,
+    "pressure_upstream": 85.9,
+    "pressure_downstream": 71.7,
+    "flow_rate": 38.0
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870742+00:00",
+    "counter": 63,
+    "pressure_upstream": 79.0,
+    "pressure_downstream": 72.6,
+    "flow_rate": 43.3
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870748+00:00",
+    "counter": 64,
+    "pressure_upstream": 79.0,
+    "pressure_downstream": 76.6,
+    "flow_rate": 46.0
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870797+00:00",
+    "counter": 73,
+    "pressure_upstream": 80.2,
+    "pressure_downstream": 70.2,
+    "flow_rate": 45.4
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870936+00:00",
+    "counter": 97,
+    "pressure_upstream": 75.3,
+    "pressure_downstream": 75.4,
+    "flow_rate": 33.4
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870623+00:00",
+    "counter": 41,
+    "pressure_upstream": 77.6,
+    "pressure_downstream": 82.4,
+    "flow_rate": 47.9
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870645+00:00",
+    "counter": 45,
+    "pressure_upstream": 83.8,
+    "pressure_downstream": 73.9,
+    "flow_rate": 30.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870572+00:00",
+    "counter": 32,
+    "pressure_upstream": 83.9,
+    "pressure_downstream": 80.0,
+    "flow_rate": 39.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870602+00:00",
+    "counter": 37,
+    "pressure_upstream": 81.9,
+    "pressure_downstream": 80.9,
+    "flow_rate": 44.7
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870662+00:00",
+    "counter": 48,
+    "pressure_upstream": 78.6,
+    "pressure_downstream": 81.4,
+    "flow_rate": 34.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870551+00:00",
+    "counter": 28,
+    "pressure_upstream": 82.3,
+    "pressure_downstream": 74.7,
+    "flow_rate": 44.2
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870410+00:00",
+    "counter": 4,
+    "pressure_upstream": 76.7,
+    "pressure_downstream": 72.3,
+    "flow_rate": 31.1
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870597+00:00",
+    "counter": 36,
+    "pressure_upstream": 89.5,
+    "pressure_downstream": 83.0,
+    "flow_rate": 49.7
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870519+00:00",
+    "counter": 22,
+    "pressure_upstream": 80.8,
+    "pressure_downstream": 72.2,
+    "flow_rate": 36.8
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870438+00:00",
+    "counter": 9,
+    "pressure_upstream": 86.3,
+    "pressure_downstream": 72.5,
+    "flow_rate": 41.6
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870925+00:00",
+    "counter": 95,
+    "pressure_upstream": 80.0,
+    "pressure_downstream": 77.8,
+    "flow_rate": 35.8
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870454+00:00",
+    "counter": 12,
+    "pressure_upstream": 78.8,
+    "pressure_downstream": 78.0,
+    "flow_rate": 30.1
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870781+00:00",
+    "counter": 70,
+    "pressure_upstream": 76.2,
+    "pressure_downstream": 83.0,
+    "flow_rate": 37.0
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870525+00:00",
+    "counter": 23,
+    "pressure_upstream": 84.6,
+    "pressure_downstream": 82.2,
+    "flow_rate": 36.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870634+00:00",
+    "counter": 43,
+    "pressure_upstream": 75.4,
+    "pressure_downstream": 76.4,
+    "flow_rate": 31.8
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870715+00:00",
+    "counter": 58,
+    "pressure_upstream": 79.8,
+    "pressure_downstream": 76.6,
+    "flow_rate": 45.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870371+00:00",
+    "counter": 1,
+    "pressure_upstream": 79.4,
+    "pressure_downstream": 75.3,
+    "flow_rate": 33.6
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870694+00:00",
+    "counter": 54,
+    "pressure_upstream": 78.4,
+    "pressure_downstream": 73.7,
+    "flow_rate": 32.4
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870903+00:00",
+    "counter": 91,
+    "pressure_upstream": 81.2,
+    "pressure_downstream": 73.2,
+    "flow_rate": 40.4
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870578+00:00",
+    "counter": 33,
+    "pressure_upstream": 78.8,
+    "pressure_downstream": 77.5,
+    "flow_rate": 49.9
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870759+00:00",
+    "counter": 66,
+    "pressure_upstream": 86.3,
+    "pressure_downstream": 74.7,
+    "flow_rate": 30.4
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870449+00:00",
+    "counter": 11,
+    "pressure_upstream": 80.2,
+    "pressure_downstream": 80.2,
+    "flow_rate": 48.9
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870775+00:00",
+    "counter": 69,
+    "pressure_upstream": 80.8,
+    "pressure_downstream": 75.2,
+    "flow_rate": 44.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870404+00:00",
+    "counter": 3,
+    "pressure_upstream": 80.8,
+    "pressure_downstream": 83.7,
+    "flow_rate": 49.7
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870834+00:00",
+    "counter": 78,
+    "pressure_upstream": 86.1,
+    "pressure_downstream": 71.8,
+    "flow_rate": 31.3
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870876+00:00",
+    "counter": 86,
+    "pressure_upstream": 83.7,
+    "pressure_downstream": 74.8,
+    "flow_rate": 36.8
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870764+00:00",
+    "counter": 67,
+    "pressure_upstream": 78.8,
+    "pressure_downstream": 81.1,
+    "flow_rate": 31.3
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870769+00:00",
+    "counter": 68,
+    "pressure_upstream": 81.6,
+    "pressure_downstream": 72.7,
+    "flow_rate": 37.7
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.871043+00:00",
+    "counter": 99,
+    "pressure_upstream": 98.7,
+    "pressure_downstream": 17.4,
+    "flow_rate": 2.1
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870753+00:00",
+    "counter": 65,
+    "pressure_upstream": 79.7,
+    "pressure_downstream": 77.8,
+    "flow_rate": 32.0
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870887+00:00",
+    "counter": 88,
+    "pressure_upstream": 85.8,
+    "pressure_downstream": 76.8,
+    "flow_rate": 45.3
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870651+00:00",
+    "counter": 46,
+    "pressure_upstream": 88.3,
+    "pressure_downstream": 75.5,
+    "flow_rate": 45.9
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870845+00:00",
+    "counter": 80,
+    "pressure_upstream": 80.1,
+    "pressure_downstream": 73.7,
+    "flow_rate": 38.3
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870618+00:00",
+    "counter": 40,
+    "pressure_upstream": 80.6,
+    "pressure_downstream": 80.9,
+    "flow_rate": 39.8
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870567+00:00",
+    "counter": 31,
+    "pressure_upstream": 75.8,
+    "pressure_downstream": 82.7,
+    "flow_rate": 34.8
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870856+00:00",
+    "counter": 82,
+    "pressure_upstream": 81.2,
+    "pressure_downstream": 80.0,
+    "flow_rate": 34.6
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870866+00:00",
+    "counter": 84,
+    "pressure_upstream": 85.5,
+    "pressure_downstream": 79.4,
+    "flow_rate": 44.3
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870459+00:00",
+    "counter": 13,
+    "pressure_upstream": 78.5,
+    "pressure_downstream": 73.2,
+    "flow_rate": 39.7
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870850+00:00",
+    "counter": 81,
+    "pressure_upstream": 89.7,
+    "pressure_downstream": 76.0,
+    "flow_rate": 41.8
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870861+00:00",
+    "counter": 83,
+    "pressure_upstream": 86.1,
+    "pressure_downstream": 71.9,
+    "flow_rate": 43.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870502+00:00",
+    "counter": 19,
+    "pressure_upstream": 77.3,
+    "pressure_downstream": 78.6,
+    "flow_rate": 37.1
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870892+00:00",
+    "counter": 89,
+    "pressure_upstream": 77.0,
+    "pressure_downstream": 72.3,
+    "flow_rate": 43.9
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870640+00:00",
+    "counter": 44,
+    "pressure_upstream": 83.0,
+    "pressure_downstream": 77.6,
+    "flow_rate": 39.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870683+00:00",
+    "counter": 52,
+    "pressure_upstream": 79.4,
+    "pressure_downstream": 80.3,
+    "flow_rate": 37.9
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870530+00:00",
+    "counter": 24,
+    "pressure_upstream": 81.7,
+    "pressure_downstream": 73.9,
+    "flow_rate": 41.2
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870481+00:00",
+    "counter": 17,
+    "pressure_upstream": 86.4,
+    "pressure_downstream": 78.3,
+    "flow_rate": 32.6
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870871+00:00",
+    "counter": 85,
+    "pressure_upstream": 80.6,
+    "pressure_downstream": 76.0,
+    "flow_rate": 37.2
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870607+00:00",
+    "counter": 38,
+    "pressure_upstream": 78.7,
+    "pressure_downstream": 75.0,
+    "flow_rate": 30.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870426+00:00",
+    "counter": 7,
+    "pressure_upstream": 90.0,
+    "pressure_downstream": 81.7,
+    "flow_rate": 32.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870672+00:00",
+    "counter": 50,
+    "pressure_upstream": 86.2,
+    "pressure_downstream": 78.3,
+    "flow_rate": 33.0
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870656+00:00",
+    "counter": 47,
+    "pressure_upstream": 78.5,
+    "pressure_downstream": 74.2,
+    "flow_rate": 31.2
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870396+00:00",
+    "counter": 2,
+    "pressure_upstream": 81.4,
+    "pressure_downstream": 74.9,
+    "flow_rate": 44.9
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870678+00:00",
+    "counter": 51,
+    "pressure_upstream": 86.1,
+    "pressure_downstream": 71.3,
+    "flow_rate": 41.6
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870584+00:00",
+    "counter": 34,
+    "pressure_upstream": 84.2,
+    "pressure_downstream": 72.6,
+    "flow_rate": 33.9
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870914+00:00",
+    "counter": 93,
+    "pressure_upstream": 88.9,
+    "pressure_downstream": 84.3,
+    "flow_rate": 37.6
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870898+00:00",
+    "counter": 90,
+    "pressure_upstream": 77.0,
+    "pressure_downstream": 77.5,
+    "flow_rate": 45.0
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870629+00:00",
+    "counter": 42,
+    "pressure_upstream": 82.8,
+    "pressure_downstream": 73.8,
+    "flow_rate": 35.0
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870909+00:00",
+    "counter": 92,
+    "pressure_upstream": 86.3,
+    "pressure_downstream": 75.1,
+    "flow_rate": 44.4
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870416+00:00",
+    "counter": 5,
+    "pressure_upstream": 77.9,
+    "pressure_downstream": 74.0,
+    "flow_rate": 34.8
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870726+00:00",
+    "counter": 60,
+    "pressure_upstream": 82.1,
+    "pressure_downstream": 82.3,
+    "flow_rate": 37.2
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870792+00:00",
+    "counter": 72,
+    "pressure_upstream": 86.7,
+    "pressure_downstream": 80.5,
+    "flow_rate": 49.0
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870822+00:00",
+    "counter": 76,
+    "pressure_upstream": 77.9,
+    "pressure_downstream": 82.7,
+    "flow_rate": 40.2
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.871081+00:00",
+    "counter": 100,
+    "pressure_upstream": 98.7,
+    "pressure_downstream": 17.4,
+    "flow_rate": 2.1
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870816+00:00",
+    "counter": 75,
+    "pressure_upstream": 76.3,
+    "pressure_downstream": 75.0,
+    "flow_rate": 44.4
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870882+00:00",
+    "counter": 87,
+    "pressure_upstream": 88.3,
+    "pressure_downstream": 76.7,
+    "flow_rate": 45.8
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870508+00:00",
+    "counter": 20,
+    "pressure_upstream": 87.3,
+    "pressure_downstream": 80.9,
+    "flow_rate": 46.7
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870931+00:00",
+    "counter": 96,
+    "pressure_upstream": 79.4,
+    "pressure_downstream": 73.3,
+    "flow_rate": 38.0
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870688+00:00",
+    "counter": 53,
+    "pressure_upstream": 86.8,
+    "pressure_downstream": 78.6,
+    "flow_rate": 31.2
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870561+00:00",
+    "counter": 30,
+    "pressure_upstream": 79.5,
+    "pressure_downstream": 81.7,
+    "flow_rate": 46.2
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870545+00:00",
+    "counter": 27,
+    "pressure_upstream": 82.7,
+    "pressure_downstream": 70.1,
+    "flow_rate": 37.4
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870421+00:00",
+    "counter": 6,
+    "pressure_upstream": 88.9,
+    "pressure_downstream": 70.7,
+    "flow_rate": 30.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870535+00:00",
+    "counter": 25,
+    "pressure_upstream": 87.7,
+    "pressure_downstream": 74.0,
+    "flow_rate": 39.4
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870443+00:00",
+    "counter": 10,
+    "pressure_upstream": 81.8,
+    "pressure_downstream": 78.1,
+    "flow_rate": 46.2
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870433+00:00",
+    "counter": 8,
+    "pressure_upstream": 80.1,
+    "pressure_downstream": 81.8,
+    "flow_rate": 32.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870699+00:00",
+    "counter": 55,
+    "pressure_upstream": 88.2,
+    "pressure_downstream": 82.4,
+    "flow_rate": 42.3
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870471+00:00",
+    "counter": 15,
+    "pressure_upstream": 77.5,
+    "pressure_downstream": 74.0,
+    "flow_rate": 44.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870591+00:00",
+    "counter": 35,
+    "pressure_upstream": 78.0,
+    "pressure_downstream": 79.3,
+    "flow_rate": 32.4
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870787+00:00",
+    "counter": 71,
+    "pressure_upstream": 77.9,
+    "pressure_downstream": 75.8,
+    "flow_rate": 33.2
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870997+00:00",
+    "counter": 98,
+    "pressure_upstream": 79.5,
+    "pressure_downstream": 61.6,
+    "flow_rate": 116.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870828+00:00",
+    "counter": 77,
+    "pressure_upstream": 89.9,
+    "pressure_downstream": 82.0,
+    "flow_rate": 41.0
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870731+00:00",
+    "counter": 61,
+    "pressure_upstream": 81.1,
+    "pressure_downstream": 83.8,
+    "flow_rate": 36.1
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870513+00:00",
+    "counter": 21,
+    "pressure_upstream": 89.2,
+    "pressure_downstream": 73.1,
+    "flow_rate": 32.3
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870705+00:00",
+    "counter": 56,
+    "pressure_upstream": 78.4,
+    "pressure_downstream": 78.8,
+    "flow_rate": 45.0
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870667+00:00",
+    "counter": 49,
+    "pressure_upstream": 90.0,
+    "pressure_downstream": 76.6,
+    "flow_rate": 30.1
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870720+00:00",
+    "counter": 59,
+    "pressure_upstream": 76.7,
+    "pressure_downstream": 73.7,
+    "flow_rate": 45.6
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870803+00:00",
+    "counter": 74,
+    "pressure_upstream": 83.6,
+    "pressure_downstream": 80.7,
+    "flow_rate": 35.9
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870476+00:00",
+    "counter": 16,
+    "pressure_upstream": 83.0,
+    "pressure_downstream": 75.4,
+    "flow_rate": 33.7
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870496+00:00",
+    "counter": 18,
+    "pressure_upstream": 77.6,
+    "pressure_downstream": 84.7,
+    "flow_rate": 42.9
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870920+00:00",
+    "counter": 94,
+    "pressure_upstream": 80.7,
+    "pressure_downstream": 84.2,
+    "flow_rate": 46.9
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870540+00:00",
+    "counter": 26,
+    "pressure_upstream": 85.7,
+    "pressure_downstream": 79.9,
+    "flow_rate": 46.2
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870839+00:00",
+    "counter": 79,
+    "pressure_upstream": 88.8,
+    "pressure_downstream": 75.7,
+    "flow_rate": 38.6
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870710+00:00",
+    "counter": 57,
+    "pressure_upstream": 84.4,
+    "pressure_downstream": 78.0,
+    "flow_rate": 46.5
+  },
+  {
+    "device_id": "GM-HYDROLOGIC-01",
+    "timestamp": "2026-10-08T04:04:22.870556+00:00",
+    "counter": 29,
+    "pressure_upstream": 86.9,
+    "pressure_downstream": 80.7,
+    "flow_rate": 33.2
+  }
+]

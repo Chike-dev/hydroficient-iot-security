@@ -1,0 +1,16 @@
+﻿============================================================
+IDENTITY ATTACK SIMULATION
+============================================================
+
+------------------------------------------------------------
+SCENARIO A: Correct Client Certificate
+------------------------------------------------------------
+Testing connection with valid device-001 certificate...
+
+============================================================
+TEST: Valid Client Certificate
+============================================================
+Expected: Connection succeeds
+Actual:   CONNECTION SUCCEEDED
+
+>>> TEST PASSED - Connection succeeded as expected <<<

@@ -1,0 +1,80 @@
+
+[91m[1m
+  +===========================================================+
+  |                                                           |
+  |          A T T A C K   S I M U L A T O R                  |
+  |                                                           |
+  |   Target: Grand Marina Hotel                              |
+  |   System: Water Monitoring Pipeline                       |
+  |   Mode:   Three-Phase Attack Sequence                     |
+  |                                                           |
+  +===========================================================+
+[0m
+C:\Users\chike\Documents\EXTERN Files\Project 7 – Real-Time Security Dashboard\Step 1 – Dashboard Architecture\Lab Code\attack_simulator.py:90: DeprecationWarning: Callback API version 1 is deprecated, update to latest version
+  self.client = mqtt.Client(
+[93m[*][0m Scanning for MQTT broker...
+[91m[+][0m Connected to localhost:8883
+
+
+[96m=======================================================
+  PHASE 1: EAVESDROPPING
+=======================================================[0m
+
+[93mS[0m[93mu[0m[93mb[0m[93ms[0m[93mc[0m[93mr[0m[93mi[0m[93mb[0m[93mi[0m[93mn[0m[93mg[0m[93m [0m[93mt[0m[93mo[0m[93m [0m[93mh[0m[93my[0m[93md[0m[93mr[0m[93mo[0m[93mf[0m[93mi[0m[93mc[0m[93mi[0m[93me[0m[93mn[0m[93mt[0m[93m/[0m[93mg[0m[93mr[0m[93ma[0m[93mn[0m[93md[0m[93mm[0m[93ma[0m[93mr[0m[93mi[0m[93mn[0m[93ma[0m[93m/[0m[93m#[0m[93m.[0m[93m.[0m[93m.[0m
+[91m[+][0m Now intercepting ALL hotel water system messages...
+
+[2m+------------- [91mINTERCEPTED[2m --------------+[0m
+[2m|[0m Topic: [96mhydroficient/grandmarina/device-001/sensors[0m
+[2m|[0m Pressure: [93m58.42 PSI[0m
+[2m|[0m Flow: [93m47.61 LPM[0m
+[2m|[0m Time: [97m07:40:33[0m
+[2m+-------------------------------------------+[0m
+
+[2m+------------- [91mINTERCEPTED[2m --------------+[0m
+[2m|[0m Topic: [96mhydroficient/grandmarina/device-001/sensors[0m
+[2m|[0m Pressure: [93m61.77 PSI[0m
+[2m|[0m Flow: [93m46.86 LPM[0m
+[2m|[0m Time: [97m07:40:38[0m
+[2m+-------------------------------------------+[0m
+
+
+[2mCaptured 2 messages.[0m
+
+
+[96m=======================================================
+  PHASE 2: DATA INJECTION
+=======================================================[0m
+
+[93mC[0m[93mr[0m[93ma[0m[93mf[0m[93mt[0m[93mi[0m[93mn[0m[93mg[0m[93m [0m[93mf[0m[93ma[0m[93mk[0m[93me[0m[93m [0m[93ms[0m[93me[0m[93mn[0m[93ms[0m[93mo[0m[93mr[0m[93m [0m[93mr[0m[93me[0m[93ma[0m[93md[0m[93mi[0m[93mn[0m[93mg[0m[93m [0m[93mw[0m[93mi[0m[93mt[0m[93mh[0m[93m [0m[93mb[0m[93mo[0m[93mg[0m[93mu[0m[93ms[0m[93m [0m[93mH[0m[93mM[0m[93mA[0m[93mC[0m[93m.[0m[93m.[0m[93m.[0m
+[91m[!][0m Sent: pressure = 250 PSI (DANGER ZONE!)
+[93m[!][0m HMAC is fake - subscriber should reject this
+
+
+[96m=======================================================
+  PHASE 3: REPLAY ATTACK
+=======================================================[0m
+
+[93mR[0m[93me[0m[93m-[0m[93ms[0m[93me[0m[93mn[0m[93md[0m[93mi[0m[93mn[0m[93mg[0m[93m [0m[93mp[0m[93mr[0m[93me[0m[93mv[0m[93mi[0m[93mo[0m[93mu[0m[93ms[0m[93ml[0m[93my[0m[93m [0m[93mc[0m[93ma[0m[93mp[0m[93mt[0m[93mu[0m[93mr[0m[93me[0m[93md[0m[93m [0m[93mm[0m[93me[0m[93ms[0m[93ms[0m[93ma[0m[93mg[0m[93me[0m[93m.[0m[93m.[0m[93m.[0m
+[93m[!][0m This message has an old timestamp and old sequence number
+[91m[!][0m Replayed captured message
+[93m[!][0m Subscriber should reject: stale timestamp OR duplicate sequence
+
+
+[91m[1m
+  +===================================================+
+  |                                                   |
+  |            ATTACK SEQUENCE COMPLETE               |
+  |                                                   |
+  |   Check the dashboard - were attacks blocked?     |
+  |                                                   |
+  +===================================================+
+[0m
+[96mExpected results:[0m
+  Phase 1 (Eavesdrop): Messages visible - TLS protects the
+                       wire, but this attacker has mTLS certs.
+  Phase 2 (Inject):    [92mBLOCKED[0m - HMAC mismatch
+  Phase 3 (Replay):    [92mBLOCKED[0m - stale timestamp or duplicate sequence
+
+[93mIf the subscriber accepted any attacks, the defenses have a gap.[0m
+[93mIf ALL were blocked, your pipeline is secure.[0m
+
