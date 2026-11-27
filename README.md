@@ -1,9 +1,19 @@
 # Jr. Security Engineer — IoT Cyber Defense Externship (Hydroficient)
 
+> 🏆 **Top Performer** — recognized in the top 10% of participants (Extern, Nov 2026).
+
 Hands-on security engineering work completed by **Chike Okigbo** as a junior security engineer
 on the **Hydroficient IoT Cyber Defense** externship (Extern program 659).
 
-**What it does, in one line:** takes a hotel's IoT water-monitoring sensor network from a wide-open,
+**Background.** [Hydroficient](https://www.extern.com/externships/hydroficient-iot-cyber-defense-externship)
+is a climate-technology company that builds automated systems to optimize water usage in commercial and
+industrial buildings across North America. Its smart water-management platform streams sensor data
+constantly, so a breach could disrupt real operations. Over an 8-week program I worked as a cybersecurity
+engineer hardening that kind of system — using a **simulated hotel water-monitoring deployment** ("Grand
+Marina") as the lab — and the work builds toward a Security Improvement Report: risk insights,
+documentation, and design recommendations that better protect their devices and data.
+
+**What it does, in one line:** takes an IoT water-monitoring sensor network from a wide-open,
 unencrypted MQTT pipeline to a hardened, defended, and self-monitoring system — building the pipeline
 first, then proving each attack against it and shipping the control that stops it.
 
