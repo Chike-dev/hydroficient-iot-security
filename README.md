@@ -1,41 +1,63 @@
-# Hydroficient IoT Cyber Defense Externship
+# Jr. Security Engineer — IoT Cyber Defense Externship (Hydroficient)
 
-Work from the **Hydroficient IoT Cyber Defense** externship (Extern program 659), completed by
-**Chike Okigbo** as a junior security engineer. The scenario: securing the IoT water-monitoring
-system for a fictional client, *Grand Marina*.
+Hands-on security engineering work completed by **Chike Okigbo** as a junior security engineer
+on the **Hydroficient IoT Cyber Defense** externship (Extern program 659).
 
-The eight projects build on each other — from threat modeling an IoT fleet, through standing up an
-insecure MQTT telemetry pipeline, to hardening it with TLS, device identity (mTLS), replay
-defenses, a real-time dashboard, and finally AI-based anomaly detection.
+**What it does, in one line:** takes a hotel's IoT water-monitoring sensor network from a wide-open,
+unencrypted MQTT pipeline to a hardened, defended, and self-monitoring system — building the pipeline
+first, then proving each attack against it and shipping the control that stops it.
+
+## What this proves
+
+This is a full defensive build, not a set of disconnected exercises. Across eight projects it
+demonstrates the ability to:
+
+- **Build** a working IoT telemetry pipeline (MQTT publishers, subscribers, and a broker) that moves
+  real sensor data end to end.
+- **Threat-model** that system — mapping assets, CIA impact, and attacker paths before writing defenses.
+- **Protect data in transit** with TLS encryption, so readings can't be sniffed or read off the wire.
+- **Enforce device identity** with mutual TLS (mTLS) and per-device certificates, so only provisioned
+  devices can connect — and rogue/expired/forged devices are rejected.
+- **Defeat replay and forgery** with HMAC message signing plus timestamp/counter freshness checks, so a
+  captured message can't be replayed and a fake reading can't be forged without the key.
+- **Detect and respond in real time** with a live monitoring dashboard that shows normal, rule-blocked,
+  and AI-flagged traffic at a glance during an active attack.
+- **Catch the unknown** with a machine-learning anomaly detector (Isolation Forest) that flags
+  suspicious sensor behavior the fixed rules don't cover.
+
+Each layer is validated by running the matching attack against it and capturing the evidence.
 
 ## Projects
 
-| # | Project | Focus |
-|---|---------|-------|
-| 1 | IoT Systems & Threat Modeling | Asset/CIA analysis and a threat model for the water-monitoring system |
-| 2 | Python for IoT Security | Python fundamentals and a simulated sensor-data generator |
-| 3 | Insecure MQTT Pipeline | A working-but-unencrypted publish/subscribe pipeline, and its vulnerabilities |
-| 4 | Securing the Pipeline (TLS) | Encrypting the MQTT pipeline with TLS |
-| 5 | Enforcing Device Identity & Provisioning | Mutual TLS (mTLS), per-device certs, and identity attack simulations |
-| 6 | Defeating Replay Attacks | HMAC message signing and timestamp/nonce freshness checks |
-| 7 | Real-Time Security Dashboard | Live monitoring dashboard and the capstone presentation |
-| 8 | AI Anomaly Detection | Machine-learning model for detecting anomalous sensor behavior |
+| # | Project | What it builds / protects |
+|---|---------|---------------------------|
+| 1 | [IoT Systems & Threat Modeling](Project%201%20%E2%80%93%20IoT%20Systems%20%26%20Threat%20Modeling) | Asset/CIA analysis and a threat model for the water-monitoring system |
+| 2 | [Python for IoT Security](Project%202%20%E2%80%93%20Python%20for%20IoT%20Security) | Python foundations and a simulated sensor-data generator (the telemetry source) |
+| 3 | [Insecure MQTT Pipeline](Project%203%20%E2%80%93%20Insecure%20MQTT%20Pipeline) | A working publish/subscribe pipeline — and a documented view of everything it exposes |
+| 4 | [Securing the Pipeline (TLS)](Project%204%20%E2%80%93%20Securing%20the%20Pipeline%20%28TLS%29) | Encrypts the MQTT pipeline with TLS so traffic can't be read in transit |
+| 5 | [Enforcing Device Identity & Provisioning](Project%205%20%E2%80%93%20Enforcing%20Device%20Identity%20%26%20Provisioning) | Mutual TLS, per-device certs, and identity attack simulations (rogue/expired/forged) |
+| 6 | [Defeating Replay Attacks](Project%206%20%E2%80%93%20Defeating%20Replay%20Attacks) | HMAC signing + freshness checks that stop replayed and forged messages |
+| 7 | [Real-Time Security Dashboard](Project%207%20%E2%80%93%20Real-Time%20Security%20Dashboard) | A live attack-monitoring dashboard and the capstone presentation |
+| 8 | [AI Anomaly Detection](Project%208%20%E2%80%93%20AI%20Anomaly%20Detection) | An ML model that flags anomalous sensor behavior beyond the fixed rules |
 
-Each project folder holds the deliverable documents, lab code, screenshots, and logs.
+Each project folder holds the deliverable documents, lab code, screenshots, and run logs.
 See [`CATALOGUE.md`](CATALOGUE.md) for a file-by-file index.
+
+## Tech stack
+
+Python (`paho-mqtt`, `cryptography`, `scikit-learn`, `pandas`) · [Eclipse Mosquitto](https://mosquitto.org/)
+MQTT broker · TLS / mTLS (X.509) · HMAC-SHA256 · WebSocket dashboard (HTML/JS) · Isolation Forest.
 
 ## Running the lab code
 
-The pipelines use the [Eclipse Mosquitto](https://mosquitto.org/) MQTT broker and Python
-(`paho-mqtt`, `cryptography`, `scikit-learn`). The TLS/mTLS labs rely on certificates generated
-locally by the `generate_certs.py` / `generate_client_certs.py` scripts in each project.
+The TLS/mTLS labs rely on certificates generated locally by the `generate_certs.py` /
+`generate_client_certs.py` scripts in each project's `Lab Code/` folder.
 
-> **Note on certificates:** Private keys (`*-key.pem`) are intentionally **not** committed — they
-> are throwaway lab material for `localhost` and are excluded via `.gitignore`. Regenerate them by
-> running the cert-generation script in the relevant project's `Lab Code/` folder. The
-> `SHARED_SECRET` value in the replay-defense code is a lab/demo constant, not a real credential.
+> **Certificates & secrets:** Private keys (`*-key.pem`) are intentionally **not** committed — they
+> are throwaway lab material for `localhost`, excluded via `.gitignore`. Regenerate them with the
+> cert-generation script in the relevant project. The `SHARED_SECRET` in the replay-defense code is a
+> lab/demo constant, not a real credential.
 
-## About
+---
 
-Completed November 2026. This repository is a portfolio record of the externship and is intended
-for educational and demonstration purposes.
+*Completed 2026 · a portfolio record of the externship, for educational and demonstration purposes.*

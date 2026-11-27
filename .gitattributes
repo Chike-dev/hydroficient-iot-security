@@ -1,0 +1,12 @@
+# Make GitHub's language bar reflect the engineering code (Python/HTML),
+# not the coursework notebooks and evidence files. These are still fully
+# visible in the repo — this only affects the language statistics.
+*.ipynb linguist-documentation
+*.docx  linguist-documentation
+*.pptx  linguist-documentation
+*.pdf   linguist-documentation
+*.png   linguist-documentation
+*.jpg   linguist-documentation
+*.jpeg  linguist-documentation
+*.log   linguist-documentation
+*.md    linguist-documentation
